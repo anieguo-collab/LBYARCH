@@ -16,7 +16,7 @@ The execution time of each kernel was measured over 20 runs, and the average exe
 | 16,777,216 (2²⁴) | 33.732 | 13.450 |
 | 268435456 (2²⁸)| 652.927 | 271.386 |
 
-![Output](Screenshots/average.png)
+![Output](average.png)
 
 ### Performance Analysis
 
