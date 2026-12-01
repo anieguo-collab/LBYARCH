@@ -6,17 +6,17 @@
 
 ## 1. Comparative Execution Time and Performance Analysis
 
-This project implements the dot product operation using two different programming approaches: C and x86-64 Assembly. Both kernels calculate the dot product of two vectors containing double-precision floating-point values.
-
 The execution time of each kernel was measured over 20 runs, and the average execution time was recorded.
 
-### Benchmark Results
+### Average Time
 
 | Vector Size (n) | C Average Time (ms) | x86-64 Average Time (ms) |
 |---:|---:|---:|
-| 1,048,576 (2²⁰) | 2.253 | 0.824 |
-| 16,777,216 (2²⁴) | 34.542 | 14.476 |
-| [Third vector size] | [Result] | [Result] |
+| 1,048,576 (2²⁰) | 2.173 | 0.868 |
+| 16,777,216 (2²⁴) | 33.732 | 13.450 |
+| 268435456 (2²⁸)| 652.927 | 271.386 |
+
+![Output](Screenshots/average.png)
 
 ### Performance Analysis
 
