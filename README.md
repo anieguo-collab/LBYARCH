@@ -8,7 +8,7 @@
 
 The execution time of each kernel was measured over 20 runs, and the average execution time was recorded.
 
-### Average Time
+### Average Time of Debug Mode
 
 | Vector Size (n) | C Average Time (ms) | x86-64 Average Time (ms) |
 |---:|---:|---:|
@@ -16,29 +16,31 @@ The execution time of each kernel was measured over 20 runs, and the average exe
 | 16,777,216 (2²⁴) | 33.732 | 13.450 |
 | 268435456 (2²⁸)| 652.927 | 271.386 |
 
-![Output](average.png)
+### Average Time of Release Mode
+
+| Vector Size (n) | C Average Time (ms) | x86-64 Average Time (ms) |
+|---:|---:|---:|
+| 1,048,576 (2²⁰) | 1.126 | 1.114 |
+| 16,777,216 (2²⁴) | 14.345 | 14.544 |
+| 268435456 (2²⁸)| 306.018 | 259.145 |
+
+
 
 ### Performance Analysis
 
-Based on the initial benchmark results, the x86-64 Assembly implementation performed faster than the C implementation for both tested vector sizes.
+Based on the results, the x86-64 Assembly implementation performed faster than the C implementation for all tested vector sizes.
 
 For a vector size of 2²⁰, the Assembly implementation was approximately 2.73 times faster than C. For a vector size of 2²⁴, it was approximately 2.39 times faster.
 
 These results show that the Assembly implementation achieved lower average execution times in the initial tests. However, performance may vary depending on compiler optimization settings, processor architecture, and build configuration.
 
-## 2. C Program Output and Correctness Check
+## 2. C Program Output and x86-64 Assembly Program Output and Correctness Check (Debug Mode)
 
-The screenshot below shows the execution of the C implementation, including its computed dot product result and correctness check.
+The screenshot below shows the execution of the C implementation and the x86-64, including its computed dot product result and correctness check.
 
-![C Program Output](Screenshots/C_Output.png)
+![Output](output.png)
 
-## 3. x86-64 Assembly Program Output and Correctness Check
-
-The screenshot below shows the execution of the x86-64 Assembly implementation, including its computed dot product result and correctness check.
-
-![x86-64 Assembly Program Output](Screenshots/Assembly_Output.png)
-
-## 4. Video Demonstrations
+## 3. Video Demonstrations
 
 The following videos demonstrate the source code, compilation, and execution of both implementations. Each video is approximately 5–10 minutes long.
 
