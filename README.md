@@ -32,6 +32,10 @@ The results show that the x86-64 Assembly implementation performed considerably 
 
 However, in Release mode, the performance gap became significantly smaller. For vector sizes of 2²⁰ and 2²⁴, the execution times of both implementations were nearly identical, with C being slightly faster for 2²⁴. For the largest vector size, 2²⁸, Assembly performed faster than C.
 
+According to Microsoft, the improvement in the C implementation during Release mode can be attributed to compiler optimizations, which may include loop optimization and automatic vectorization. Meanwhile, the Assembly implementation uses explicitly written scalar SIMD instructions, which remain the same across both configurations.
+
+Overall, the results demonstrate that compiler optimization significantly affects the performance of the C implementation. Although Assembly performed better in most of the tests, it did not consistently outperform optimized C code in Release mode.
+
 ## 2. C Program Output and x86-64 Assembly Program Output and Correctness Check (Debug Mode)
 
 The screenshot below shows the execution of the C implementation and the x86-64, including its computed dot product result and correctness check.
@@ -46,12 +50,5 @@ Release:
 
 ## 3. Video Demonstrations
 
-The following videos demonstrate the source code, compilation, and execution of both implementations. Each video is approximately 5–10 minutes long.
-
-### C Implementation
-- **Video:** [Insert C Demonstration Video Link]
-- Demonstrates the C source code, compilation process, program execution, and correctness check.
-
-### x86-64 Assembly Implementation
-- **Video:** [Insert x86-64 Assembly Demonstration Video Link]
-- Demonstrates the Assembly source code, explanation of the SIMD instructions, compilation process, program execution, and correctness check.
+The following videos demonstrate the source code, compilation, and execution of both implementations. 
+(link)
