@@ -28,17 +28,21 @@ The execution time of each kernel was measured over 20 runs, and the average exe
 
 ### Performance Analysis
 
-Based on the results, the x86-64 Assembly implementation performed faster than the C implementation for all tested vector sizes.
+The results show that the x86-64 Assembly implementation performed considerably faster than the C implementation in Debug mode across all tested vector sizes.
 
-For a vector size of 2²⁰, the Assembly implementation was approximately 2.73 times faster than C. For a vector size of 2²⁴, it was approximately 2.39 times faster.
-
-These results show that the Assembly implementation achieved lower average execution times in the initial tests. However, performance may vary depending on compiler optimization settings, processor architecture, and build configuration.
+However, in Release mode, the performance gap became significantly smaller. For vector sizes of 2²⁰ and 2²⁴, the execution times of both implementations were nearly identical, with C being slightly faster for 2²⁴. For the largest vector size, 2²⁸, Assembly performed faster than C.
 
 ## 2. C Program Output and x86-64 Assembly Program Output and Correctness Check (Debug Mode)
 
 The screenshot below shows the execution of the C implementation and the x86-64, including its computed dot product result and correctness check.
 
+Debug:
+
 ![Output](output.png)
+
+Release:
+
+![Output](output_release.png)
 
 ## 3. Video Demonstrations
 
